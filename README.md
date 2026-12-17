@@ -52,11 +52,6 @@ Kit: STM32F429I-Discovery (ARM Cortex-M4).
 | `qActitud`, `qFix`, `qRumbo`, `qLCD` | Colas entre tareas |
 | `tmrVida` | Temporizador periódico de 500 ms |
 
-## Pendiente
-
-- [ ] Cálculo opcional de la velocidad a partir de la hora UTC de la trama GGA
-- [ ] Rumbo con magnetómetro o filtro (ahora sale solo de las coordenadas GPS)
-- [ ] Pruebas completas en placa con VirtualGPS
 
 ## Estructura
 
